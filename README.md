@@ -28,7 +28,7 @@ AI Systems Engineer, Prompt Architect, and Full-Stack Developer designing struct
 ## Contribution Activity
 
 <!-- Optional: populate with Platane/snk outputting to your `output` branch -->
-<img src="https://raw.githubusercontent.com/alexemmanuel/alexemmanuel/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/alexemmanuel/portfolio-/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 
 ---
 
