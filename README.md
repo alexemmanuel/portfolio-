@@ -1,71 +1,138 @@
-# Emmanuel Chimezie — AI Systems Engineer & Computer Engineer
+<div align="center">
 
-AI Systems Engineer, Prompt Architect, and Full-Stack Developer based in Abuja, Nigeria. I design structured prompts and LLM workflows, then build them into practical AI applications. I hold a B.Eng. in Computer Engineering from Oduduwa University and am open to remote opportunities worldwide.
+### Emmanuel Chimezie
+**AI Systems Engineer · Prompt Architect · Computer Engineer (B.Eng.)**
 
-[**View the live portfolio**](https://alexemmanuel.github.io/portfolio-/) · [GitHub](https://github.com/alexemmanuel) · [ORCID](https://orcid.org/0009-0004-6345-1280) · [LinkedIn](https://www.linkedin.com/in/emmanuel-uzochukwu-chimezie-371a0b1b3) · [X](https://x.com/letusholdsome)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=for-the-badge)](https://alexemmanuel.github.io/portfolio-/)
+[![GitHub](https://img.shields.io/badge/GitHub-alexemmanuel-181717?style=for-the-badge&logo=github)](https://github.com/alexemmanuel)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-uzochukwu-chimezie-371a0b1b3)
+[![X](https://img.shields.io/badge/X-letusholdsome-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/letusholdsome)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--7345--1280-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-7345-1280)
 
-## Featured projects
+</div>
+
+---
+
+## About Me
+
+**B.Eng. Computer Engineering (Oduduwa University) | Abuja, Nigeria (WAT / GMT+1)**
+
+AI Systems Engineer, Prompt Architect, and Full-Stack Developer designing structured prompts and LLM workflows, then building them into practical AI applications. Open to remote opportunities worldwide.
+
+- **Experience:** AI Prompt Engineer & Application Developer — Independent / Freelance (Mar 2023–Present); Technical Operations Support — Nigerian Bulk Electricity Trading Company (Oct 2023–Oct 2024); Computer Systems Engineer — Pearl Pearl, Ikeja, Lagos (Jun 2019–Aug 2021)
+- **Education:** B.Eng. Computer Engineering, Second Class Upper — Oduduwa University (2017–Sep 2023)
+- **Award:** Most Resourceful Student
+
+---
+
+## Contribution Activity
+
+<!-- Optional: populate with Platane/snk outputting to your `output` branch -->
+<img src="https://raw.githubusercontent.com/alexemmanuel/alexemmanuel/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+
+---
+
+## Tech Stack & Tools
+
+> Prompt architecture, LLM orchestration, full-stack web apps, and generative pipelines.
+
+### Core Languages & Web
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" alt="TypeScript" /><br />
+      <sub><b>TypeScript</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript" /><br />
+      <sub><b>JavaScript</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="React" /><br />
+      <sub><b>React</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" alt="Next.js" /><br />
+      <sub><b>Next.js</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js" /><br />
+      <sub><b>Node.js</b></sub>
+    </td>
+  </tr>
+</table>
+
+### AI, Backend & Tooling
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python" /><br />
+      <sub><b>Python</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" alt="FastAPI" /><br />
+      <sub><b>FastAPI</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="40" alt="Supabase" /><br />
+      <sub><b>Supabase</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="40" alt="Redis" /><br />
+      <sub><b>Redis</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="40" alt="Vite" /><br />
+      <sub><b>Vite</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Featured Projects
 
 ### Chain Stories — One Line at a Time
-**Status: Live prototype** · [Open the app](https://alexemmanuel.github.io/chain-stories/)
-
-A collaborative writing app where each person chooses a unique lowercase author name and adds one line to a shared story. Includes a timeline, guide, and archives; chains inactive for 30+ days are archived, and chains with fewer than five lines may be deleted. Built with React, Vite, custom paper-inspired CSS, and browser storage.
-
-![Chain Stories onboarding](proof/chainstory-1.jpg) ![Chain Stories timeline](proof/chainstory-2.jpg) ![Chain Stories writing view](proof/chainstory-3.jpg)
+> Collaborative writing app where writers pick a unique lowercase name and add one line to a shared story.
+- Includes timeline, guide, and archives; chains inactive for 30+ days are archived, and chains under five lines may be deleted.
+- **Stack:** `React` `Vite` `CSS` `Browser Storage`
+- [![Live App](https://img.shields.io/badge/Live_App-Open-e11d48?style=flat-square)](https://alexemmanuel.github.io/chain-stories/)
 
 ### The Lazy App — Multi-Service Aggregator
-**Status: Prototype**
-
-A single dashboard concept for discovering and comparing apartments, travel, delivery, dispatch, and professional services against a user's preferences and budget. Listings identify their providers and link out to complete transactions. The portfolio describes a React/Node.js app, Supabase (PostgreSQL), third-party REST API normalization, SWR caching, and serverless/edge deployment.
-
-![The Lazy App proof 1](proof/lazyapp-1.jpg) ![The Lazy App proof 2](proof/lazyapp-2.jpg) ![The Lazy App proof 3](proof/lazyapp-3.jpg)
+> Single dashboard concept for comparing apartments, travel, delivery, dispatch, and services against budget and preferences.
+- Provider-attributed listings with external checkout links, REST API normalization, SWR caching, and serverless/edge deployment.
+- **Stack:** `React` `Node.js` `Supabase` `PostgreSQL` `SWR`
+- [![Portfolio](https://img.shields.io/badge/Portfolio-Case_Study-111827?style=flat-square)](https://alexemmanuel.github.io/portfolio-/)
 
 ### Debate & Poetry Arena — Dual-LLM Debate Platform
-**Status: Live application** · [Open the app](https://thedebate.lovable.app/)
-
-A platform for hosting and watching live, upcoming, past, and local debates, with live poetry challenges. Its debate engine pairs Claude 3.5 Sonnet and GPT-4o with turn-taking orchestration, context summarization, output guardrails, and streaming. Portfolio stack: Python/FastAPI, WebSockets, and React/Next.js.
-
-![Debate Arena overview](proof/debate-1.jpg) ![Debate Arena analysis](proof/debate-2.jpg) ![Debate Arena topics](proof/debate-3.jpg)
+> Live, upcoming, past, and local debates plus live poetry challenges powered by orchestrated LLM turns.
+- Pairs Claude 3.5 Sonnet and GPT-4o with context summarization, streaming, and output guardrails.
+- **Stack:** `Python` `FastAPI` `WebSockets` `React` `Next.js`
+- [![Live App](https://img.shields.io/badge/Live_App-Open-e11d48?style=flat-square)](https://thedebate.lovable.app/)
 
 ### NFT Forge — Generative AI Art Platform
-**Status: Live application** · [Live prototype](https://lovable.dev/projects/62693973-e624-4f7d-959a-31686f661516) · [Source code](https://github.com/alexemmanuel/nftgen)
+> Generative art pipeline with trait compositing, seed control, batch workers, and Web3 metadata generation.
+- **Stack:** `FastAPI` `Celery` `Redis` `Pillow` `OpenCV` `Node.js` `React` `Supabase`
+- [![Live Prototype](https://img.shields.io/badge/Live_Prototype-Lovable-e11d48?style=flat-square)](https://lovable.dev/projects/62693973-e624-4f7d-959a-31686f661516) [![Source](https://img.shields.io/badge/GitHub-nftgen-181717?style=flat-square&logo=github)](https://github.com/alexemmanuel/nftgen)
 
-A generative art workflow using Stable Diffusion APIs and a Python image pipeline for post-processing, trait compositing, and seed control. Celery/Redis workers handle batch generation; the portfolio also describes ControlNet conditioning and automated Web3 metadata generation. Stack includes FastAPI, Pillow, OpenCV, Node.js, React, and Supabase.
+---
 
-![NFT Forge landing page](proof/nftforge-1.jpg) ![NFT Forge prompt generator](proof/nftforge-2.jpg) ![NFT Forge generated output](proof/nftforge-3.jpg)
+## Expertise & Focus
 
-## Expertise
+- **Prompt Architecture & LLMs:** System prompts, agentic workflows, multi-stage reasoning, context guardrails, fallacy-detection logic
+- **Application & Systems Engineering:** TypeScript/JavaScript, React, Next.js, Node.js, Supabase, hardware diagnostics, workflow automation
+- **Generative Media & Prototyping:** Claude, Grok, Lovable, Claude Artifacts, generative image APIs
 
-- **Prompt architecture and LLMs:** system prompts, agentic workflows, multi-stage reasoning, context guardrails, and fallacy-detection logic.
-- **Application development:** TypeScript/JavaScript, React, Node.js, Next.js, APIs, database integration, and Supabase.
-- **AI workflows and generative media:** Claude, Grok, Lovable, Claude Artifacts, generative image APIs, and rapid prototyping.
-- **Systems and product engineering:** computer engineering, hardware diagnostics, technical operations, UI/UX logic, workflow automation, and problem-solving.
+## Credentials & Proof
 
-The portfolio's self-assessed proficiency indicators are: Prompt Architecture 95%, LLM Workflows 92%, App Development 90%, Generative Pipelines 88%, System Architecture 85%, and Full-Stack & APIs 82%.
+Generative AI · GEN.AI for Growth Marketing · GEN.AI (UI/UX) · AI Prompt Engineering · Speaker Recognition · Mathematics Brain Challenge Winner · B.Eng. Degree & NYSC — stored in [`portfolio-`](https://alexemmanuel.github.io/portfolio-/) (`proof/`).
 
-## Experience
+---
 
-- **AI Prompt Engineer & Application Developer — Independent Specialist / Freelance** (Mar 2023–Present): built multi-stage prompt systems and agentic workflows, shipped AI debate/moderation and generative-media projects, and developed full-stack prototypes with TypeScript, LLM APIs, and Supabase.
-- **Technical Operations Support — Nigerian Bulk Electricity Trading Company** (Oct 2023–Oct 2024): resolved operational system issues and supported infrastructure troubleshooting.
-- **Computer Systems Engineer — Pearl Pearl, Ikeja, Lagos** (Jun 2019–Aug 2021): led hardware diagnostics, software configuration, system maintenance, and troubleshooting.
+## Connect With Me
 
-## Education, awards & credentials
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge)](https://alexemmanuel.github.io/portfolio-/#home)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-uzochukwu-chimezie-371a0b1b3)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/alexemmanuel)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/primalhippos)
 
-**B.Eng. Computer Engineering, Second Class Upper** — Oduduwa University, Ipetu Modu, Osun State (2017–September 2023).
-
-Award: **Most Resourceful Student**.
-
-Credentials and recognition shown in the portfolio: Generative AI; GEN.AI for Growth Marketing; GEN.AI — The Future of UI/UX Design; AI Prompt Engineering; Speaker for Computer Engineering; Mathematics Brain Challenge Winner; University Degree Certificate; and NYSC. The credential gallery images are in [`proof/`](proof/): [award](proof/ar.jpg), [generative AI](proof/generative-ai.jpg), [growth marketing](proof/gen.AI-for-marketing.png), [future of UI/UX](proof/FUTURE-OF-UIUX.jpeg), [prompt engineering](proof/ai-prompt-engineering.jpg), [speaker recognition](proof/rs.jpg), [mathematics award](proof/me.jpg), [degree](proof/unicert.jpg), and [NYSC](proof/nysc.jpg).
-
-## Contact
-
-Abuja, Nigeria (WAT/GMT+1) · Available for global remote work. Use the [portfolio contact form](https://alexemmanuel.github.io/portfolio-/#home) or connect via [LinkedIn](https://www.linkedin.com/in/emmanuel-uzochukwu-chimezie-371a0b1b3).
-
-## Repository contents
-
-- [`index.html`](index.html) — complete responsive portfolio, project case studies, resume, skills, credentials gallery, and contact form.
-- [`CHIMEZIE-CV.pdf`](CHIMEZIE-CV.pdf) — downloadable ATS-ready engineer CV.
-- [`potriat.png`](potriat.png) — portfolio portrait.
-- [`proof/`](proof/) — project screenshots and credential/recognition images used by the portfolio.
-
-The site is a static HTML portfolio published on GitHub Pages; open `index.html` in a browser to view it locally. Project status labels above reflect the portfolio, and prototypes are identified as prototypes.
