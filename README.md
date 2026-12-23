@@ -6,7 +6,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=for-the-badge)](https://alexemmanuel.github.io/portfolio-/)
 [![GitHub](https://img.shields.io/badge/GitHub-alexemmanuel-181717?style=for-the-badge&logo=github)](https://github.com/alexemmanuel)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-uzochukwu-chimezie-371a0b1b3)
-[![X](https://img.shields.io/badge/X-letusholdsome-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/letusholdsome)
+[![X](https://img.shields.io/badge/X-letusholdsome-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/primalhippos)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--7345--1280-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-7345-1280)
 
 </div>
